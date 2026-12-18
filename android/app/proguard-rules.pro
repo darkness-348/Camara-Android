@@ -1,0 +1,15 @@
+# Reglas R8 / ProGuard para AgroCampo Inspector (Cámara, Micrófono y Audio)
+-keep class io.flutter.app.** { *; }
+-keep class io.flutter.plugin.** { *; }
+-keep class io.flutter.util.** { *; }
+-keep class io.flutter.view.** { *; }
+-keep class io.flutter.** { *; }
+-keep class io.flutter.plugins.** { *; }
+-keep class com.baseflow.permissionhandler.** { *; }
+-keep class com.llfbandit.record.** { *; }
+-keep class com.ryanheise.just_audio.** { *; }
+-keep class com.ryanheise.audio_session.** { *; }
+-keep class androidx.media3.** { *; }
+-keep class com.github.dart_lang.jni.** { *; }
+-dontwarn io.flutter.embedding.**
+-dontwarn androidx.media3.**
